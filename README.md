@@ -43,3 +43,5 @@ python3 pytheos.py mydistro version123 amd64
 ```
 python3 pytheos.py debian 13 amd64
 ```
+
+# TODO FINISH(sorry for that...)
